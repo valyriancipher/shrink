@@ -1,0 +1,2 @@
+rootProject.name = "ValyrianShrink"
+include(":app")
